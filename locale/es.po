@@ -33,3 +33,11 @@ msgstr "Cancelar"
 msgctxt "wizard_button:account.invoice.post_invoices,start,post:"
 msgid "Post"
 msgstr "Comptabilizar"
+
+msgctxt "field:account.invoice.post_invoices.start,company:"
+msgid "Company"
+msgstr "Empresa"
+
+msgctxt "model:account.invoice.post_invoices.start,string:"
+msgid "Account Invoice Post Invoices Start"
+msgstr "Inicio de la contabilización de facturas"
