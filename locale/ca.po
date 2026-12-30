@@ -6,19 +6,17 @@ msgctxt "field:account.invoice.post_invoices.start,all_invoices:"
 msgid "All Invoices?"
 msgstr "Totes les factures?"
 
-#, fuzzy
 msgctxt "field:account.invoice.post_invoices.start,id:"
 msgid "ID"
-msgstr "Identificador"
+msgstr "ID"
 
-#, fuzzy
 msgctxt "field:account.invoice.post_invoices.start,invoices:"
 msgid "Invoices"
-msgstr "Totes les factures"
+msgstr "Factures"
 
 msgctxt "model:account.invoice.post_invoices.start,name:"
 msgid "Post invoices start"
-msgstr ""
+msgstr "Inici de la comptabilització de factures"
 
 msgctxt "model:ir.action,name:wizard_post_invoices"
 msgid "Post invoices"
@@ -28,12 +26,18 @@ msgctxt "view:account.invoice.post_invoices.start:"
 msgid "Post invoices"
 msgstr "Comptabilitzar factures"
 
-#, fuzzy
 msgctxt "wizard_button:account.invoice.post_invoices,start,end:"
 msgid "Cancel"
 msgstr "Cancel·la"
 
-#, fuzzy
 msgctxt "wizard_button:account.invoice.post_invoices,start,post:"
 msgid "Post"
-msgstr "Confirma"
+msgstr "Comptabilitza"
+
+msgctxt "field:account.invoice.post_invoices.start,company:"
+msgid "Company"
+msgstr "Empresa"
+
+msgctxt "model:account.invoice.post_invoices.start,string:"
+msgid "Account Invoice Post Invoices Start"
+msgstr "Inici de la comptabilització de factures"
